@@ -11,10 +11,6 @@ int compare(const void *a, const void *b) {
         return 1;
     }
 
-    if (thingInfo2->count == 0) {
-        return -1;
-    }
-
     return thingInfo1->count - thingInfo2->count;
 }
 
