@@ -10,7 +10,7 @@ int compare(const void *a, const void *b);
 
 int getIdProduct(char *input) {
     FILE *inputFile = fopen(input, "r");
-    long product = 0;
+    int product = 0;
 
     if (inputFile) {
         int id;
